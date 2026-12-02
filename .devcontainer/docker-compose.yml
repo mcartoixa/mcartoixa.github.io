@@ -1,0 +1,13 @@
+services:
+  mcartoixa-github-io:
+    build:
+      context: ..
+      dockerfile: .devcontainer/Dockerfile
+    user: mcartoixa
+    volumes:
+      - workspace:/home/mcartoixa/src
+      - ..:/home/mcartoixa/mnt
+    working_dir: /home/mcartoixa/src
+    command: /bin/sh -c "while sleep 1000; do :; done"
+volumes:
+  workspace:

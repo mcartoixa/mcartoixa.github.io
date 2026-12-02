@@ -1,0 +1,28 @@
+// For format details, see https://aka.ms/devcontainer.json.
+{
+  "name": "mcartoixa.github.io development container",
+  "dockerComposeFile": [
+    "docker-compose.yml"
+  ],
+  "service": "mcartoixa-github-io",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "EditorConfig.EditorConfig",
+        "neilding.language-liquid"
+      ],
+      "settings": {
+        "remote.autoForwardPorts": true
+      }
+    }
+  },
+  "portsAttributes": {
+    "4000": {
+      "label": "mcartoixa.github.io",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "remoteUser": "mcartoixa",
+  "workspaceFolder": "/home/mcartoixa/src",
+  "postCreateCommand": "if [ ! -d \"$HOME/src/.git/\" ]; then cd && sudo chown mcartoixa ~/src && git clone -c core.autocrlf=input git@github.com:mcartoixa/mcartoixa.github.io.git src; fi && cd ~/src && git config core.autocrlf input && bundle install"
+}
