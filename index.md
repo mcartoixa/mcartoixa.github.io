@@ -4,4 +4,4 @@ Projects:
 Documentation:
 * [ant-sf](/ant-sf/)
 
-<small>See more at [https://www.mcartoixa.me](https://www.mcartoixa.me)</small>
+<small>See my main website at [https://www.mcartoixa.me](https://www.mcartoixa.me)</small>
